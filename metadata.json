@@ -1,0 +1,7 @@
+{
+  "name": "GermaLingo - Niemiecki B1/B2",
+  "description": "A mobile-first web application for Polish speakers to learn German vocabulary at the B1-B2 level, featuring smart flashcards, interactive exercises, and AI-powered pronunciation feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
